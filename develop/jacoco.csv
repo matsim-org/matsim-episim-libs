@@ -52,8 +52,8 @@ MATSim Episim,org.matsim.episim.model,RandomInitialInfections,33,193,13,15,2,36,
 MATSim Episim,org.matsim.episim.model,FaceMask,71,108,7,5,11,26,10,9,5,8
 MATSim Episim,org.matsim.episim.model,ContactTransmissionType,0,15,0,0,0,3,0,1,0,1
 MATSim Episim,org.matsim.episim.model,LegacySplitImmunityModel,7,36,1,2,1,9,1,5,0,4
-MATSim Episim,org.matsim.episim.model,ProgressionModel,3,0,0,0,3,0,3,0,3,0
 MATSim Episim,org.matsim.episim.model,ExplicitImmunityModel.SourceIndex,0,82,0,6,0,13,0,7,0,4
+MATSim Episim,org.matsim.episim.model,ProgressionModel,3,0,0,0,3,0,3,0,3,0
 MATSim Episim,org.matsim.episim.model,NoAntibodyModel,1,5,0,0,1,3,1,3,1,3
 MATSim Episim,org.matsim.episim.model,DefaultAntibodyModel,0,321,1,37,0,68,1,24,0,6
 MATSim Episim,org.matsim.episim.model,VaccinationType,5,145,2,6,1,32,3,13,1,11
@@ -87,8 +87,8 @@ MATSim Episim,org.matsim.episim,InfectionEventHandler.1.new TypeLiteral() {...},
 MATSim Episim,org.matsim.episim,InfectionEventHandler.1.new TypeLiteral() {...},0,8,0,0,0,1,0,1,0,1
 MATSim Episim,org.matsim.episim,InfectionEventHandler.1.new TypeLiteral() {...},0,8,0,0,0,1,0,1,0,1
 MATSim Episim,org.matsim.episim,ContactTransmissionConfigGroup.Resolver,6,447,3,59,1,83,3,37,0,9
-MATSim Episim,org.matsim.episim,EpisimConfigGroup,167,906,26,37,30,253,30,116,8,105
 MATSim Episim,org.matsim.episim,TracingConfigGroup.Strategy,0,39,0,0,0,7,0,1,0,1
+MATSim Episim,org.matsim.episim,EpisimConfigGroup,167,906,26,37,30,253,30,116,8,105
 MATSim Episim,org.matsim.episim,EpisimConfigGroup.ContagiousOptimization,0,15,0,0,0,3,0,1,0,1
 MATSim Episim,org.matsim.episim,InfectionEpisodeWriter.Episode,0,208,1,7,0,40,1,8,0,5
 MATSim Episim,org.matsim.episim,InfectionEventHandler.EpisimFacility,0,4,0,0,0,2,0,1,0,1
@@ -146,8 +146,8 @@ MATSim Episim,org.matsim.episim,BatchRun.Option,47,0,0,0,11,0,5,0,5,0
 MATSim Episim,org.matsim.episim,ImmunityConfigGroup.SourceParams,44,233,12,24,7,48,12,23,0,17
 MATSim Episim,org.matsim.episim,ImmunityConfigGroup.Combinator,0,15,0,0,0,3,0,1,0,1
 MATSim Episim,org.matsim.episim,EpisimPerson.TestStatus,0,21,0,0,0,1,0,1,0,1
-MATSim Episim,org.matsim.episim,TrajectoryHandler,183,541,24,52,31,112,16,38,1,15
 MATSim Episim,org.matsim.episim,InfectionEventHandler.new AbstractModule() {...},0,70,0,0,0,10,0,2,0,2
+MATSim Episim,org.matsim.episim,TrajectoryHandler,183,541,24,52,31,112,16,38,1,15
 MATSim Episim,org.matsim.episim,PreparedRun.Run,0,15,0,0,0,6,0,1,0,1
 MATSim Episim,org.matsim.episim,ImmunityConfigGroup.Model,0,15,0,0,0,3,0,1,0,1
 MATSim Episim,org.matsim.episim,EpisimReporting,497,3157,65,158,94,503,62,95,8,32
